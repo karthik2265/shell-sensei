@@ -1,0 +1,2 @@
+# shell sensei
+this is a small shell tool built with codex - it's useful to find/google the shell command you can't remember exactly. So if you want to move file data from sample1.txt to sample2.txt you could just ask: ss "move file content from sample1.txt to sample2.txt" and this would give you a list of commands to execute :)
